@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover Edo | One State. Many Stories.</title>
+<meta name="description" content="Discover Edo State, Nigeria. Explore its rich heritage, culture, tourism and beautiful destinations.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #18352a;
+    background: #fffdf6;
+    line-height: 1.6;
+}
+
+header {
+    background: #006b3c;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 9%;
+    color: white;
+    background: linear-gradient(90deg, #003d26dd, #006b3c88),
+    url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1600&q=85") center/cover;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    max-width: 750px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 550px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffd700;
+    color: #18352a;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+
+section {
+    padding: 75px 9%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    color: #006b3c;
+    font-size: 34px;
+}
+
+.section-title p {
+    color: #666;
+}
+
+.intro {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.intro h2 {
+    font-size: 35px;
+    color: #006b3c;
+    margin-bottom: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #00000012;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #006b3c;
+    margin-bottom: 10px;
+}
+
+.why {
+    background: #edf5ee;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature {
+    padding: 25px;
+    background: white;
+    border-left: 4px solid #ffd700;
+    border-radius: 5px;
+}
+
+.visit {
+    text-align: center;
+    background: #006b3c;
+    color: white;
+}
+
+.visit h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #003d26;
+    color: white;
+    padding: 55px 8% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.footer-content h2 {
+    color: #ffd700;
+    font-size: 30px;
+}
+
+.footer-base {
+    border-top: 1px solid #ffffff40;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    header {
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        min-height: 65vh;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DISCOVER EDO.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#destinations">Explore</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <h1>One State.<br>Many Stories.</h1>
+    <p>Discover the beauty, history and unforgettable experiences of Edo State, Nigeria.</p>
+    <a href="#destinations" class="btn">Explore Edo</a>
+</section>
+
+<section id="about">
+    <div class="intro">
+        <h2>Welcome to Edo State</h2>
+        <p>
+        Located in southern Nigeria, Edo State is a land of extraordinary
+        heritage, remarkable traditions and natural beauty.
+        From the historic streets of Benin City to its rich cultural
+        landscapes, Edo has stories waiting to be discovered.
+        </p>
+    </div>
+</section>
+
+<section id="destinations">
+    <div class="section-title">
+        <h2>Explore Edo</h2>
+        <p>Discover places that tell the story of our heritage.</p>
+    </div>
+
+    <div class="cards">
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=700" alt="African natural landscape">
+            <div class="card-content">
+                <h3>Natural Beauty</h3>
+                <p>Experience the forests, landscapes and natural attractions of Edo.</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=700" alt="Traditional African art">
+            <div class="card-content">
+                <h3>Rich Heritage</h3>
+                <p>Explore the artistic traditions and history of the ancient Benin Kingdom.</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Scenic travel destination">
+            <div class="card-content">
+                <h3>Adventure</h3>
+                <p>Find new experiences and appreciate the beauty of Edo State.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="why">
+    <div class="section-title">
+        <h2>WHY EDO?</h2>
+        <p>One State. Many Stories.</p>
+    </div>
+
+    <div class="features">
+        <div class="feature">
+            <h3>Rich Heritage</h3>
+            <p>A remarkable history shaped by the legacy of the Benin Kingdom.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Warm Hospitality</h3>
+            <p>Experience the welcoming spirit and traditions of Edo people.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Beautiful Landscapes</h3>
+            <p>Discover nature, forests and fascinating destinations.</p>
+        </div>
+    </div>
+</section>
+
+<section class="visit" id="contact">
+    <h2>Discover Something Extraordinary.</h2>
+    <p>Your journey into Edo's history, culture and beauty starts here.</p>
+    <br>
+    <a href="https://en.wikipedia.org/wiki/Edo_State" class="btn">Plan Your Visit</a>
+</section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div>
+            <h2>DISCOVER EDO.</h2>
+            <p>One State. Many Stories.</p>
+        </div>
+        <div>
+            <h3>Explore More</h3>
+            <p>Heritage | Culture | Tourism</p>
+            <p>Benin City, Edo State, Nigeria.</p>
+        </div>
+    </div>
+
+    <div class="footer-base">
+        &copy; 2026 Discover Edo. All Rights Reserved.
+    </div>
+</footer>
+
+</body>
+</html>
